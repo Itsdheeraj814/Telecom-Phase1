@@ -47,7 +47,7 @@ persist_dir = "chroma_store"
 # Load environment variables from a .env file
 load_dotenv()
 # Get your key from https://aistudio.google.com/api-keys
-API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyAs4aHnVzq-3QyYwXtvcQ6pTF2w9-WjC6M")
+API_KEY = os.getenv("GEMINI_API_KEY")
 
 CUSTOMER_CSV = "customer.csv"
 RESULTS_CSV = "call_results.csv"
